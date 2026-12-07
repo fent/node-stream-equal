@@ -20,9 +20,6 @@ after(() => {
 
 /**
  * Tests that the same file is equal with different options.
- *
- * @param {Object} options1
- * @param {Object} options2
  */
 const testEqual = (
   options1: Record<string, unknown>,
@@ -40,9 +37,6 @@ const testEqual = (
 
 /**
  * Writes to a stream imitating an asynchronous manner.
- *
- * @param {WritableStream} stream
- * @param {string|Array<Object>} list
  */
 const writeToStream = (stream: Writable, list: string | Array<unknown>) => {
   const pieces = Array.isArray(list) ? list : list.split(' ');
