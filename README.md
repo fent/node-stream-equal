@@ -5,6 +5,7 @@ Test that two readable streams are equal to each other.
 [![npm](https://img.shields.io/npm/v/stream-equal)](https://www.npmjs.com/package/stream-equal)
 [![Node.js CI](https://github.com/fent/node-stream-equal/actions/workflows/nodejs.yml/badge.svg)](https://github.com/fent/node-stream-equal/actions/workflows/nodejs.yml)
 [![codecov](https://codecov.io/gh/fent/node-stream-equal/branch/master/graph/badge.svg)](https://codecov.io/gh/fent/node-stream-equal)
+[![CodSpeed Badge](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://codspeed.io/fent/node-stream-equal)
 
 # Usage
 
