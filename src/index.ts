@@ -110,18 +110,14 @@ const createReadFn = (
     if (streamState.pos < otherStreamState.pos) {
       const minLength = Math.min(data.length, otherStreamState.data.length);
 
-      const streamData = data.slice(0, minLength);
-      streamState.data = data.slice(minLength);
-
-      const otherStreamData = otherStreamState.data.slice(0, minLength);
-      otherStreamState.data = otherStreamState.data.slice(minLength);
-
-      // Compare.
-      for (let i = 0; i < minLength; i++) {
-        if (streamData[i] !== otherStreamData[i]) {
-          return resolve(false);
-        }
+      if (
+        data.compare(otherStreamState.data, 0, minLength, 0, minLength) !== 0
+      ) {
+        return resolve(false);
       }
+
+      streamState.data = data.subarray(minLength);
+      otherStreamState.data = otherStreamState.data.subarray(minLength);
     } else {
       streamState.data = data;
     }
